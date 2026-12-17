@@ -1,0 +1,8 @@
+# Ferramentas/skills locais (não publicar no Pages)
+.opencode/
+.agents/
+
+# Sistema/temporários
+.DS_Store
+Thumbs.db
+*.log
