@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="SM Stevenson Mafaldo Contabilidade Consultiva LTDA — Contabilidade consultiva, gestão fiscal, departamento pessoal e orientação estratégica em Rio Branco - AC." />
-  <title>SM Stevenson Mafaldo Contabilidade Consultiva LTDA</title>
+  <meta name="description" content="SM Stevenson Mafaldo Contabilidade Consultiva LTDA — contabilidade consultiva, gestão fiscal, departamento pessoal e abertura de empresas em Rio Branco - AC." />
+  <meta name="theme-color" content="#0b0d10" />
+  <title>SM Contabilidade Consultiva | Rio Branco - AC</title>
 
   <!--
     VERIFICAÇÃO DE DOMÍNIO DA META BUSINESS:
@@ -12,15 +13,19 @@
     <meta name="facebook-domain-verification" content="SEU_CODIGO_AQUI" />
   -->
 
+  <link rel="icon" type="image/png" href="icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <header class="site-header" id="topo">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
     <div class="container header-inner">
-      <a href="#topo" class="brand" aria-label="Página inicial da SM Stevenson Mafaldo Contabilidade Consultiva LTDA">
+      <a href="#topo" class="brand" aria-label="Página inicial da SM Contabilidade Consultiva">
+        <img src="icon.png" alt="" class="brand-icon" width="44" height="44" decoding="async" />
         <span class="brand-text">
           <strong>SM Contabilidade</strong>
           <small>Contabilidade Consultiva</small>
@@ -28,158 +33,263 @@
       </a>
 
       <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mainNav">
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </button>
 
       <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
         <a href="#servicos">Serviços</a>
-        <a href="#diferenciais">Diferenciais</a>
+        <a href="#como-atuamos">Como atuamos</a>
         <a href="#sobre">Sobre</a>
         <a href="#contato">Contato</a>
         <!-- Substitua 5568000000000 pelo número oficial com DDI + DDD -->
-        <a href="https://wa.me/5568000000000" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+        <a href="https://wa.me/5568000000000?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20SM%20Contabilidade." target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm nav-cta">
           Falar no WhatsApp
         </a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
+  <main id="conteudo">
+    <section class="hero" aria-label="Apresentação">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-inner">
         <div class="hero-content">
-          <span class="eyebrow">Rio Branco · Acre</span>
-          <h1>Contabilidade consultiva com rigor técnico e visão estratégica.</h1>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Rio Branco · Acre</p>
+          <h1>Contabilidade que dá <span class="text-gold">clareza</span> para o seu negócio crescer.</h1>
           <p class="hero-lead">
-            Apoiamos empresas na gestão contábil, fiscal e trabalhista com clareza, conformidade e proximidade para decisões seguras no dia a dia.
+            A <strong>SM Stevenson Mafaldo Contabilidade Consultiva</strong> apoia empresas na gestão contábil, fiscal e trabalhista com rigor técnico, organização e orientação próxima para decisões seguras.
           </p>
           <div class="hero-actions">
             <!-- Substitua 5568000000000 pelo número oficial com DDI + DDD -->
-            <a href="https://wa.me/5568000000000" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-              Atendimento via WhatsApp
+            <a href="https://wa.me/5568000000000?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20SM%20Contabilidade." target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+              <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-4.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Falar com um especialista
             </a>
-            <a href="#servicos" class="btn btn-outline-light">
-              Conhecer serviços
-            </a>
+            <a href="#servicos" class="btn btn-outline-light">Conhecer serviços</a>
+          </div>
+          <div class="hero-trust" aria-label="Diferenciais rápidos">
+            <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 3 19 6v5c0 5-3 7.5-7 9-4-1.5-7-4-7-9V6l7-3Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Conformidade e segurança</span>
+            <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 12h4l2 7 4-14 2 7h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Visão consultiva</span>
+            <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Atendimento próximo</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-frame">
+            <img src="emblema-sm.jpg" alt="" class="hero-emblem" width="1600" height="900" decoding="async" fetchpriority="high" />
+            <div class="hero-frame-ring"></div>
+          </div>
+          <div class="hero-float-card hero-float-card-a">
+            <span class="float-label">Foco</span>
+            <strong>Gestão &amp; Regularidade</strong>
+          </div>
+          <div class="hero-float-card hero-float-card-b">
+            <span class="float-label">Atuação</span>
+            <strong>Rio Branco - AC</strong>
           </div>
         </div>
       </div>
     </section>
+
+    <div class="trust-strip" aria-label="Compromissos">
+      <div class="container trust-strip-inner">
+        <div class="strip-item"><span class="strip-icon" aria-hidden="true">01</span><span>Rotinas contábeis organizadas</span></div>
+        <div class="strip-item"><span class="strip-icon" aria-hidden="true">02</span><span>Orientação clara para decidir</span></div>
+        <div class="strip-item"><span class="strip-icon" aria-hidden="true">03</span><span>Compromisso com prazos e normas</span></div>
+      </div>
+    </div>
 
     <section class="section" id="servicos">
       <div class="container">
-        <div class="section-heading">
-          <span class="eyebrow">O que fazemos</span>
-          <h2>Serviços contábeis e consultivos</h2>
-          <p>Soluções estruturadas para apoiar a operação da sua empresa com segurança e organização.</p>
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>O que fazemos</p>
+            <h2>Soluções contábeis para cada fase da sua empresa.</h2>
+          </div>
+          <p class="section-lead">Do dia a dia fiscal ao planejamento, cuidamos da parte contábil para você focar no crescimento do negócio.</p>
         </div>
 
         <div class="cards-grid">
-          <article class="card">
+          <article class="card service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z" stroke="currentColor" stroke-width="1.7"/><path d="M8 9h8M8 13h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
             <h3>Gestão Contábil</h3>
-            <p>Escrituração contábil, elaboração de demonstrativos e acompanhamento financeiro para visão clara do negócio.</p>
+            <p>Escrituração, demonstrações e acompanhamento contábil para uma visão clara e confiável do seu negócio.</p>
           </article>
 
-          <article class="card">
-            <h3>Fiscal e Tributário</h3>
-            <p>Apuração de tributos, entrega de obrigações acessórias e apoio na análise de enquadramento e conformidade fiscal.</p>
+          <article class="card service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3v18M7 7c0-1.7 2.2-3 5-3s5 1.3 5 3-2.2 3-5 3-5 1.3-5 3 2.2 3 5 3 5-1.3 5-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Fiscal &amp; Tributário</h3>
+            <p>Apuração de tributos, obrigações acessórias e orientação para manter a empresa em conformidade e bem estruturada.</p>
           </article>
 
-          <article class="card">
+          <article class="card service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M16 21v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="9" cy="7" r="3.5" stroke="currentColor" stroke-width="1.7"/><path d="M22 21v-1a4 4 0 0 0-3-3.87M16 3.13a3.5 3.5 0 0 1 0 6.75" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
             <h3>Departamento Pessoal</h3>
-            <p>Rotinas trabalhistas, folha de pagamento, admissões, encargos e acompanhamento das exigências legais da equipe.</p>
+            <p>Folha, admissões, encargos e rotinas trabalhistas conduzidas com cuidado para proteger a empresa e a equipe.</p>
           </article>
 
-          <article class="card">
-            <h3>Abertura e Regularização</h3>
-            <p>Orientação na constituição de empresas, alterações contratuais, regularização cadastral e ajustes societários.</p>
+          <article class="card service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7l-5-5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 2v5h5M9 13h6M9 17h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Abertura &amp; Regularização</h3>
+            <p>Constituição, alterações contratuais e regularização cadastral com orientação segura em cada etapa.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section section-dark" id="diferenciais">
-      <div class="container">
-        <div class="section-heading section-heading-light">
-          <span class="eyebrow">Como trabalhamos</span>
-          <h2>Diferenciais do atendimento</h2>
-          <p>Proximidade, método e responsabilidade técnica em cada etapa.</p>
+    <section class="section section-dark section-pattern" id="como-atuamos">
+      <div class="container split-layout">
+        <div class="split-sticky">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Como atuamos</p>
+          <h2>Mais que obrigação fiscal: parceria para decidir melhor.</h2>
+          <p class="section-lead section-lead-light">Trabalhamos de forma consultiva, com linguagem clara e processos organizados — para que você entenda os números e tenha segurança em cada decisão.</p>
+          <a href="https://wa.me/5568000000000?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20SM%20Contabilidade." target="_blank" rel="noopener noreferrer" class="link-arrow">
+            Agendar uma conversa
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
         </div>
 
-        <div class="pillars-grid">
-          <div class="pillar">
-            <h3>Atendimento Consultivo</h3>
-            <p>Linguagem objetiva e orientação prática para que o gestor entenda os impactos contábeis e fiscais antes de decidir.</p>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">01</span>
+            <div>
+              <h3>Entendimento do negócio</h3>
+              <p>Conhecemos a realidade da sua empresa para orientar com precisão, e não com respostas genéricas.</p>
+            </div>
           </div>
-
-          <div class="pillar">
-            <h3>Processos e Tecnologia</h3>
-            <p>Organização de rotinas, padronização de informações e uso de ferramentas modernas para reduzir falhas e retrabalho.</p>
+          <div class="step">
+            <span class="step-num">02</span>
+            <div>
+              <h3>Rotinas organizadas</h3>
+              <p>Processos e prazos conduzidos com método, reduzindo riscos, retrabalho e surpresas.</p>
+            </div>
           </div>
-
-          <div class="pillar">
-            <h3>Segurança e Conformidade</h3>
-            <p>Atenção constante a prazos, normas e registros oficiais para manter a empresa regular e protegida.</p>
+          <div class="step">
+            <span class="step-num">03</span>
+            <div>
+              <h3>Orientação consultiva</h3>
+              <p>Traduzimos a contabilidade em informação útil, para apoiar decisões com confiança.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <section class="section" id="sobre">
-      <div class="container about-box">
-        <div>
-          <span class="eyebrow">Sobre o escritório</span>
-          <h2>Parceria contábil comprometida com a evolução da empresa</h2>
+      <div class="container about-layout">
+        <div class="about-visual">
+          <div class="about-photo-frame">
+            <img src="emblema-sm.jpg" alt="Emblema da SM Stevenson Mafaldo Contabilidade Consultiva" class="about-photo" loading="lazy" width="1600" height="900" />
+          </div>
+          <div class="about-badge">
+            <strong>SM</strong>
+            <span>Contabilidade<br/>Consultiva</span>
+          </div>
         </div>
-        <div class="about-copy">
-          <p>
-            A <strong>SM Stevenson Mafaldo Contabilidade Consultiva LTDA</strong> atua com foco em prestar um serviço contábil sério, transparente e alinhado às necessidades reais de quem empreende em Rio Branco, no Acre.
+
+        <div class="about-content">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Sobre o escritório</p>
+          <h2>Rigor técnico, transparência e proximidade com quem empreende.</h2>
+          <p class="about-lead">
+            A <strong>SM Stevenson Mafaldo Contabilidade Consultiva LTDA</strong> atua em Rio Branco – Acre com o compromisso de oferecer um serviço contábil sério, claro e alinhado às necessidades reais de cada empresa.
           </p>
           <p>
-            Nosso objetivo é transformar a contabilidade em um suporte confiável para a gestão, unindo rigor técnico, clareza na comunicação e organização contínua.
+            Nosso trabalho é transformar a contabilidade em um suporte confiável para a gestão: números organizados, obrigações em dia e orientação para o próximo passo do seu negócio.
           </p>
+          <ul class="check-list">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Atendimento consultivo e linguagem objetiva</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Organização, método e responsabilidade técnica</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Foco em conformidade e segurança para a empresa</span></li>
+          </ul>
+          <p class="legal-note">Razão social: SM Stevenson Mafaldo Contabilidade Consultiva LTDA · CNPJ: XX.XXX.XXX/XXXX-XX</p>
         </div>
       </div>
     </section>
 
     <section class="section section-dark" id="contato">
-      <div class="container contact-box">
-        <div class="section-heading-light">
-          <span class="eyebrow">Contato</span>
-          <h2>Fale com a nossa equipe</h2>
-          <p>Entre em contato para tirar dúvidas, solicitar informações ou iniciar uma conversa sobre a sua empresa.</p>
+      <div class="container contact-layout">
+        <div class="contact-intro">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Contato</p>
+          <h2>Vamos cuidar da contabilidade da sua empresa?</h2>
+          <p class="section-lead section-lead-light">Tire dúvidas, peça uma orientação ou solicite uma proposta. Respondemos com atenção e clareza.</p>
+
+          <div class="contact-channels">
+            <a class="channel" href="https://wa.me/5568000000000?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20SM%20Contabilidade." target="_blank" rel="noopener noreferrer">
+              <span class="channel-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-4.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="channel-body"><span class="channel-label">WhatsApp</span><span class="channel-value">[Adicionar número oficial]</span></span>
+            </a>
+            <a class="channel" href="mailto:contato@dominio.com.br">
+              <span class="channel-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4V6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m22 7-9.4 6.5a1 1 0 0 1-1.2 0L2 7" stroke="currentColor" stroke-width="1.7"/></svg></span>
+              <span class="channel-body"><span class="channel-label">E-mail</span><span class="channel-value">contato@dominio.com.br</span></span>
+            </a>
+            <div class="channel">
+              <span class="channel-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.4-7-10a7 7 0 1 1 14 0c0 5.6-7 10-7 10Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="11" r="2.7" stroke="currentColor" stroke-width="1.7"/></svg></span>
+              <span class="channel-body"><span class="channel-label">Localização</span><span class="channel-value">Rio Branco - Acre<br><small class="muted">[Endereço comercial a confirmar]</small></span></span>
+            </div>
+            <div class="channel">
+              <span class="channel-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+              <span class="channel-body"><span class="channel-label">Horário de atendimento</span><span class="channel-value">Segunda a sexta, 08:00 às 14:00 <small class="muted">(a confirmar)</small></span></span>
+            </div>
+          </div>
         </div>
 
-        <div class="contact-details">
-          <!-- Preencher com dados reais confirmados com o escritório -->
-          <p><strong>Cidade / UF:</strong> Rio Branco - AC</p>
-          <p><strong>Endereço:</strong> [Endereço comercial a confirmar]</p>
-          <p><strong>E-mail:</strong> [contato@dominio.com.br]</p>
-          <p><strong>Horário:</strong> Segunda a sexta, das 08:00 às 14:00 (a confirmar)</p>
+        <div class="contact-cta-card">
+          <p class="card-kicker">Atendimento direto</p>
+          <h3>Fale com a SM Contabilidade</h3>
+          <p>Conte um pouco sobre a sua empresa e como podemos ajudar. O primeiro contato é simples e sem compromisso.</p>
           <!-- Substitua 5568000000000 pelo número oficial com DDI + DDD -->
-          <a href="https://wa.me/5568000000000" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+          <a href="https://wa.me/5568000000000?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20SM%20Contabilidade." target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-block">
             Iniciar conversa no WhatsApp
           </a>
+          <p class="cta-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/></svg>Atendimento consultivo e sigiloso.</p>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Rodapé obrigatório: Razão Social e CNPJ visíveis conforme exigência da Meta -->
+  <!-- Rodapé obrigatório: Razão Social e CNPJ visíveis (exigência Meta/Suri) -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-legal">
-        <p class="footer-company">SM Stevenson Mafaldo Contabilidade Consultiva LTDA</p>
-        <p>CNPJ: <strong>XX.XXX.XXX/XXXX-XX</strong> · Rio Branco - AC</p>
-        <p class="footer-note">Informações institucionais para verificação cadastral e atendimento ao cliente.</p>
+      <div class="footer-brand">
+        <div class="footer-brand-lockup">
+          <span class="footer-mark" aria-hidden="true">SM</span>
+          <div>
+            <p class="footer-company">SM Stevenson Mafaldo Contabilidade Consultiva LTDA</p>
+            <p class="footer-cnpj">CNPJ: <strong>XX.XXX.XXX/XXXX-XX</strong> · Rio Branco - AC</p>
+          </div>
+        </div>
+        <p class="footer-note">Contabilidade consultiva com clareza, organização e responsabilidade técnica.</p>
       </div>
 
-      <div class="footer-meta">
-        <a href="privacidade.html">Política de Privacidade</a>
-        <p>© <span id="anoAtual">2026</span> SM Stevenson Mafaldo Contabilidade Consultiva LTDA. Todos os direitos reservados.</p>
+      <div class="footer-nav" aria-label="Links do rodapé">
+        <p class="footer-label">Navegação</p>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#como-atuamos">Como atuamos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
       </div>
+
+      <div class="footer-nav">
+        <p class="footer-label">Institucional</p>
+        <ul>
+          <li><a href="privacidade.html">Política de Privacidade</a></li>
+          <li><a href="https://wa.me/5568000000000?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20SM%20Contabilidade." target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="anoAtual">2026</span> SM Stevenson Mafaldo Contabilidade Consultiva LTDA. Todos os direitos reservados.</p>
+      <p class="footer-bottom-note">Informações institucionais para verificação cadastral e atendimento ao cliente.</p>
     </div>
   </footer>
 
