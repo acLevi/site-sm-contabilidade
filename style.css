@@ -301,7 +301,7 @@ strong { color: #fff; }
   background-image:
     linear-gradient(90deg, rgba(11, 13, 16, 0.94) 0%, rgba(11, 13, 16, 0.80) 32%, rgba(11, 13, 16, 0.42) 62%, rgba(11, 13, 16, 0.18) 100%),
     url("emblema-sm.jpg");
-  background-size: cover, cover;
+  background-size: auto, 88%;
   background-position: center, right center;
   background-repeat: no-repeat;
   overflow: hidden;
@@ -893,7 +893,7 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
     background-image:
       linear-gradient(180deg, rgba(11, 13, 16, 0.62) 0%, rgba(11, 13, 16, 0.80) 60%, rgba(11, 13, 16, 0.92) 100%),
       url("emblema-sm.jpg");
-    background-size: cover, cover;
+    background-size: auto, 88%;
     background-position: center, 65% center;
   }
   .hero-content h1 { max-width: 100%; font-size: clamp(2rem, 8.5vw, 3rem); }
