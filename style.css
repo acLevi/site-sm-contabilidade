@@ -294,7 +294,16 @@ strong { color: #fff; }
   position: relative;
   padding-top: calc(var(--header-h) + 56px);
   padding-bottom: 72px;
-  background: #0b0d10;
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  background-color: #0b0d10;
+  background-image:
+    linear-gradient(90deg, rgba(11, 13, 16, 0.96) 0%, rgba(11, 13, 16, 0.86) 36%, rgba(11, 13, 16, 0.52) 66%, rgba(11, 13, 16, 0.28) 100%),
+    url("emblema-sm.jpg");
+  background-size: cover, auto 86%;
+  background-position: center, right 5% center;
+  background-repeat: no-repeat;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
 }
@@ -305,15 +314,12 @@ strong { color: #fff; }
   width: 60%;
   height: 120%;
   background:
-    radial-gradient(ellipse 55% 60% at 70% 45%, rgba(212, 175, 90, 0.13) 0%, transparent 70%),
-    radial-gradient(ellipse 30% 40% at 80% 60%, rgba(212, 175, 90, 0.08) 0%, transparent 70%);
+    radial-gradient(ellipse 55% 60% at 70% 45%, rgba(212, 175, 90, 0.10) 0%, transparent 70%),
+    radial-gradient(ellipse 30% 40% at 80% 60%, rgba(212, 175, 90, 0.06) 0%, transparent 70%);
   pointer-events: none;
 }
 .hero-inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-  gap: 32px;
-  align-items: end;
+  display: block;
   position: relative;
 }
 .hero-content { max-width: 680px; padding: 24px 0 10px; }
@@ -880,15 +886,18 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
   }
   .nav-cta { margin-left: 0; margin-top: 10px; width: 100%; }
 
-  .hero { padding-top: calc(var(--header-h) + 36px); padding-bottom: 48px; min-height: auto; }
+  .hero {
+    padding-top: calc(var(--header-h) + 36px);
+    padding-bottom: 48px;
+    min-height: 520px;
+    background-image:
+      linear-gradient(180deg, rgba(11, 13, 16, 0.72) 0%, rgba(11, 13, 16, 0.84) 55%, rgba(11, 13, 16, 0.94) 100%),
+      url("emblema-sm.jpg");
+    background-size: cover, 86% auto;
+    background-position: center, center 58%;
+  }
   .hero-content h1 { max-width: 100%; font-size: clamp(2rem, 8.5vw, 3rem); }
   .hero-lead { font-size: 1rem; line-height: 1.75; }
-  .hero-visual { width: 100%; max-width: 520px; padding: 8px 8px 0 0; }
-  .hero-frame { aspect-ratio: 4 / 4.4; }
-  .hero-float-card { padding: 12px 16px; }
-  .hero-float-card strong { font-size: 1.05rem; }
-  .hero-float-card-a { left: -2px; bottom: 32px; }
-  .hero-float-card-b { right: -2px; top: 24px; }
 
   .trust-strip-inner { flex-direction: column; align-items: flex-start; gap: 14px; }
 
@@ -921,10 +930,6 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
   .brand-text small { font-size: 0.56rem; letter-spacing: 0.16em; }
   .hero-actions { flex-direction: column; align-items: stretch; }
   .hero-actions .btn { width: 100%; justify-content: center; }
-  .hero-visual { padding: 0; margin-top: 6px; }
-  .hero-frame { aspect-ratio: 4 / 4.8; }
-  .hero-float-card-b { display: none; }
-  .hero-float-card-a { left: 10px; bottom: 14px; }
   .about-badge { padding: 14px 16px; gap: 10px; }
   .about-badge strong { font-size: 1.6rem; }
   .contact-cta-card { padding: 24px 18px; }
