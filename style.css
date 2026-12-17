@@ -825,7 +825,7 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
     margin-top: 10px;
   }
   .hero-frame { aspect-ratio: 4 / 4.2; }
-  .hero-emblem { object-position: center 40%; }
+  .hero-emblem { object-position: center center; }
 
   .section-heading-row {
     grid-template-columns: minmax(0, 1fr);
