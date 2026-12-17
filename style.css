@@ -751,12 +751,9 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
 .footer-brand-lockup { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 18px; }
 .footer-mark {
   width: 42px; height: 42px;
-  border: 1px solid var(--gold-line-strong);
   display: block;
   flex: 0 0 auto;
-  background: #12161c;
   object-fit: contain;
-  padding: 4px;
 }
 .footer-company {
   font-size: 0.95rem;
