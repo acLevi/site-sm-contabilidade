@@ -299,10 +299,10 @@ strong { color: #fff; }
   align-items: center;
   background-color: #0b0d10;
   background-image:
-    linear-gradient(90deg, rgba(11, 13, 16, 0.96) 0%, rgba(11, 13, 16, 0.86) 36%, rgba(11, 13, 16, 0.52) 66%, rgba(11, 13, 16, 0.28) 100%),
+    linear-gradient(90deg, rgba(11, 13, 16, 0.94) 0%, rgba(11, 13, 16, 0.80) 32%, rgba(11, 13, 16, 0.42) 62%, rgba(11, 13, 16, 0.18) 100%),
     url("emblema-sm.jpg");
-  background-size: cover, auto 86%;
-  background-position: center, right 5% center;
+  background-size: cover, cover;
+  background-position: center, right center;
   background-repeat: no-repeat;
   overflow: hidden;
   border-bottom: 1px solid var(--line);
@@ -891,10 +891,10 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
     padding-bottom: 48px;
     min-height: 520px;
     background-image:
-      linear-gradient(180deg, rgba(11, 13, 16, 0.72) 0%, rgba(11, 13, 16, 0.84) 55%, rgba(11, 13, 16, 0.94) 100%),
+      linear-gradient(180deg, rgba(11, 13, 16, 0.62) 0%, rgba(11, 13, 16, 0.80) 60%, rgba(11, 13, 16, 0.92) 100%),
       url("emblema-sm.jpg");
-    background-size: cover, 86% auto;
-    background-position: center, center 58%;
+    background-size: cover, cover;
+    background-position: center, 65% center;
   }
   .hero-content h1 { max-width: 100%; font-size: clamp(2rem, 8.5vw, 3rem); }
   .hero-lead { font-size: 1rem; line-height: 1.75; }
