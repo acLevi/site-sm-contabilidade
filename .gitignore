@@ -6,3 +6,6 @@
 .DS_Store
 Thumbs.db
 *.log
+
+# Referências visuais internas (não publicar)
+.ref/

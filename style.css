@@ -7,12 +7,12 @@
   --bg-surface: #13171c;
   --bg-elevated: #181d24;
   --bg-elevated-2: #1d232c;
-  --gold: #d4af5a;
-  --gold-bright: #e7c97a;
-  --gold-deep: #b9923e;
-  --gold-soft: rgba(212, 175, 90, 0.12);
-  --gold-line: rgba(212, 175, 90, 0.28);
-  --gold-line-strong: rgba(212, 175, 90, 0.55);
+  --gold: #d4aa3a;
+  --gold-bright: #e6c25e;
+  --gold-deep: #b38d26;
+  --gold-soft: rgba(212, 170, 58, 0.12);
+  --gold-line: rgba(212, 170, 58, 0.28);
+  --gold-line-strong: rgba(212, 170, 58, 0.55);
   --ink: #f5f6f8;
   --ink-muted: #c7ced8;
   --ink-dim: #8f99a8;
@@ -170,7 +170,7 @@ strong { color: #fff; }
   background: var(--gold-bright);
   border-color: var(--gold-bright);
   color: #111418;
-  box-shadow: 0 8px 24px rgba(212, 175, 90, 0.25);
+  box-shadow: 0 8px 24px rgba(212, 170, 58, 0.25);
 }
 
 .btn-outline-light {
@@ -181,7 +181,7 @@ strong { color: #fff; }
 .btn-outline-light:hover {
   border-color: var(--gold);
   color: var(--gold-bright);
-  background: rgba(212, 175, 90, 0.06);
+  background: rgba(212, 170, 58, 0.06);
 }
 
 .btn-block { width: 100%; justify-content: center; }
@@ -197,7 +197,7 @@ strong { color: #fff; }
   background: rgba(11, 13, 16, 0.78);
   backdrop-filter: saturate(120%) blur(14px);
   -webkit-backdrop-filter: saturate(120%) blur(14px);
-  border-bottom: 1px solid rgba(212, 175, 90, 0.18);
+  border-bottom: 1px solid rgba(212, 170, 58, 0.18);
   transition: background-color var(--transition), box-shadow var(--transition);
 }
 .site-header.is-scrolled {
@@ -314,8 +314,8 @@ strong { color: #fff; }
   width: 60%;
   height: 120%;
   background:
-    radial-gradient(ellipse 55% 60% at 70% 45%, rgba(212, 175, 90, 0.10) 0%, transparent 70%),
-    radial-gradient(ellipse 30% 40% at 80% 60%, rgba(212, 175, 90, 0.06) 0%, transparent 70%);
+    radial-gradient(ellipse 55% 60% at 70% 45%, rgba(212, 170, 58, 0.10) 0%, transparent 70%),
+    radial-gradient(ellipse 30% 40% at 80% 60%, rgba(212, 170, 58, 0.06) 0%, transparent 70%);
   pointer-events: none;
 }
 .hero-inner {
@@ -381,7 +381,7 @@ strong { color: #fff; }
   inset: 0;
   background:
     linear-gradient(180deg, rgba(11,13,16,0.02) 0%, rgba(11,13,16,0.10) 40%, rgba(11,13,16,0.50) 100%),
-    radial-gradient(ellipse 75% 60% at 50% 40%, rgba(212,175,90,0.08) 0%, transparent 70%);
+    radial-gradient(ellipse 75% 60% at 50% 40%, rgba(212,170,58,0.08) 0%, transparent 70%);
   z-index: 1;
   pointer-events: none;
 }
@@ -398,7 +398,7 @@ strong { color: #fff; }
 .hero-frame-ring {
   position: absolute;
   top: 14px; left: 14px; right: 14px; bottom: 14px;
-  border: 1px solid rgba(212, 175, 90, 0.28);
+  border: 1px solid rgba(212, 170, 58, 0.28);
   z-index: 2;
   pointer-events: none;
 }
@@ -478,7 +478,7 @@ strong { color: #fff; }
 }
 .section-pattern {
   background-color: var(--bg-surface);
-  background-image: radial-gradient(rgba(212, 175, 90, 0.07) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(212, 170, 58, 0.07) 1px, transparent 1px);
   background-size: 28px 28px;
 }
 
@@ -521,7 +521,7 @@ strong { color: #fff; }
   justify-content: center;
   color: var(--gold-bright);
   border: 1px solid var(--gold-line);
-  background: rgba(212, 175, 90, 0.06);
+  background: rgba(212, 170, 58, 0.06);
   margin-bottom: 22px;
 }
 .card h3 { margin-bottom: 10px; font-size: 1.45rem; }
@@ -548,10 +548,10 @@ strong { color: #fff; }
   font-weight: 600;
   color: var(--gold-bright);
   padding-bottom: 4px;
-  border-bottom: 1px solid rgba(212,175,90,0.35);
+  border-bottom: 1px solid rgba(212,170,58,0.35);
   transition: gap var(--transition), border-color var(--transition), color var(--transition);
 }
-.link-arrow:hover { gap: 14px; color: #f0d88a; border-color: #f0d88a; text-decoration: none; }
+.link-arrow:hover { gap: 14px; color: #f0d27a; border-color: #f0d27a; text-decoration: none; }
 .link-arrow svg { transition: transform var(--transition); }
 .link-arrow:hover svg { transform: translateX(4px); }
 
@@ -684,7 +684,7 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
   width: 46px; height: 46px;
   display: flex; align-items: center; justify-content: center;
   border: 1px solid var(--gold-line);
-  background: rgba(212,175,90,0.05);
+  background: rgba(212,170,58,0.05);
   color: var(--gold);
   flex: 0 0 auto;
   transition: border-color var(--transition), color var(--transition);
@@ -985,4 +985,77 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
 @media (max-width: 760px) {
   .map-card-header { padding: 20px 20px 8px; }
   .map-embed iframe { height: 280px; }
+}
+
+/* ==================
+   GTCON BRASIL (unidade)
+   Provisório até o manual de marca da GTCON.
+   ================== */
+.eyebrow-sep { color: var(--gold-line-strong); }
+.hero .eyebrow { flex-wrap: wrap; row-gap: 6px; }
+
+.network {
+  background:
+    linear-gradient(90deg, rgba(212, 170, 58, 0.07) 0%, transparent 55%),
+    var(--bg);
+  border-bottom: 1px solid var(--line);
+  padding: 56px 0;
+  scroll-margin-top: calc(var(--header-h) + 24px);
+}
+.network-inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 48px;
+  align-items: center;
+}
+.network-lockup {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 26px;
+  border: 1px solid var(--gold-line);
+  background: rgba(212, 170, 58, 0.04);
+}
+.network-mark { width: 56px; height: 56px; object-fit: contain; }
+.network-divider { width: 1px; align-self: stretch; background: var(--gold-line-strong); }
+.gtcon-wordmark {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-body);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  color: #fff;
+}
+.gtcon-wordmark small {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 6px;
+}
+.network-body h2 { font-size: clamp(1.6rem, 2.8vw, 2.2rem); margin-bottom: 0.6rem; }
+.network-body .section-lead { margin-bottom: 0; }
+.network-link { white-space: nowrap; }
+
+.footer-network {
+  margin: 14px 0 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+}
+.footer-network a { color: var(--gold); }
+.footer-network a:hover { color: var(--gold-bright); }
+
+@media (max-width: 980px) {
+  .network-inner { grid-template-columns: minmax(0, 1fr); gap: 24px; justify-items: start; }
+}
+@media (max-width: 420px) {
+  .network-lockup { padding: 14px 18px; gap: 14px; }
+  .network-mark { width: 44px; height: 44px; }
+  .gtcon-wordmark { font-size: 1.25rem; }
 }
