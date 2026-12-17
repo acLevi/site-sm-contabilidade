@@ -124,6 +124,8 @@ h3 { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.01em; line-height:
 .cobrand-sm { width: 58px; height: 58px; object-fit: contain; }
 .cobrand-divider { width: 1px; align-self: stretch; min-height: 40px; background: var(--line-strong); }
 .cobrand-gtcon { width: 124px; height: auto; }
+.cobrand-sm-wide { width: 210px; height: auto; }
+.partner-panel .cobrand { flex-wrap: wrap; gap: 22px; }
 
 /* ========== SEÇÕES ========== */
 .section { padding: 96px 0; scroll-margin-top: var(--header-h); }
@@ -241,6 +243,7 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); }
   .cobrand { gap: 18px; }
   .cobrand-sm { width: 48px; height: 48px; }
   .cobrand-gtcon { width: 104px; }
+  .cobrand-sm-wide { width: 170px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
