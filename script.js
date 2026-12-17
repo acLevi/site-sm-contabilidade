@@ -53,11 +53,42 @@
     });
 
     window.addEventListener('resize', function () {
-      if (window.innerWidth > 760 && mainNav.classList.contains('is-open')) {
+      if (window.innerWidth > 1040 && mainNav.classList.contains('is-open')) {
         mainNav.classList.remove('is-open');
         navToggle.classList.remove('is-open');
         navToggle.setAttribute('aria-expanded', 'false');
       }
     });
   }
+
+  // Menu suspenso "Conteúdos" (no celular ele aparece sempre aberto, via CSS)
+  document.querySelectorAll('.nav-dropdown').forEach(function (dropdown) {
+    var toggle = dropdown.querySelector('.nav-dropdown-toggle');
+    if (!toggle) return;
+
+    function setOpen(open) {
+      dropdown.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    }
+
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setOpen(!dropdown.classList.contains('is-open'));
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!dropdown.contains(e.target)) setOpen(false);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && dropdown.classList.contains('is-open')) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+
+    dropdown.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () { setOpen(false); });
+    });
+  });
 })();
