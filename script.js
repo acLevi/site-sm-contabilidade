@@ -8,6 +8,18 @@
     yearSpan.textContent = String(new Date().getFullYear());
   }
 
+  // Marca no header leva ao topo
+  document.querySelectorAll('.brand[href="#topo"]').forEach(function (brand) {
+    brand.addEventListener('click', function (e) {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (window.location.pathname.endsWith('/') || window.location.pathname.endsWith('index.html') || !window.location.pathname.split('/').pop()) {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        history.pushState(null, '', '#topo');
+      }
+    });
+  });
+
   function setScrolled() {
     if (!header) return;
     header.classList.toggle('is-scrolled', window.scrollY > 10);
