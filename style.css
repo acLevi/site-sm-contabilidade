@@ -154,6 +154,7 @@ strong { color: #fff; }
     transform var(--transition);
   white-space: nowrap;
   text-decoration: none;
+  max-width: 100%;
 }
 .btn:hover { text-decoration: none; transform: translateY(-1px); }
 .btn:active { transform: translateY(0); }
@@ -697,6 +698,7 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
   color: #edf0f4;
   line-height: 1.6;
   transition: color var(--transition);
+  overflow-wrap: anywhere;
 }
 
 .contact-cta-card {
@@ -857,6 +859,7 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
 
 @media (max-width: 760px) {
   :root { --header-h: 74px; }
+  .container { width: min(var(--maxw), calc(100% - 40px)); }
   .section { padding: 72px 0; }
 
   .nav-toggle { display: inline-flex; }
@@ -883,37 +886,53 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
   .nav-cta { margin-left: 0; margin-top: 10px; width: 100%; }
 
   .hero { padding-top: calc(var(--header-h) + 36px); padding-bottom: 48px; min-height: auto; }
-  .hero-content h1 { max-width: 100%; }
-  .hero-lead { font-size: 1rem; }
-  .hero-frame { aspect-ratio: 4 / 4.6; }
+  .hero-content h1 { max-width: 100%; font-size: clamp(2rem, 8.5vw, 3rem); }
+  .hero-lead { font-size: 1rem; line-height: 1.75; }
+  .hero-visual { width: 100%; max-width: 520px; padding: 8px 8px 0 0; }
+  .hero-frame { aspect-ratio: 4 / 4.4; }
   .hero-float-card { padding: 12px 16px; }
   .hero-float-card strong { font-size: 1.05rem; }
-  .hero-float-card-a { left: -4px; bottom: 40px; }
-  .hero-float-card-b { right: -4px; top: 28px; }
+  .hero-float-card-a { left: -2px; bottom: 32px; }
+  .hero-float-card-b { right: -2px; top: 24px; }
 
   .trust-strip-inner { flex-direction: column; align-items: flex-start; gap: 14px; }
 
   .cards-grid { grid-template-columns: minmax(0, 1fr); }
+  .card { padding: 26px 22px; }
 
   .step { grid-template-columns: 44px minmax(0, 1fr); gap: 14px; padding: 22px 0; }
 
   .contact-cta-card { padding: 28px 22px; }
+  .contact-cta-card h3 { font-size: 1.7rem; }
 
   .footer-inner { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .footer-bottom { flex-direction: column; align-items: flex-start; }
 }
 
+@media (max-width: 600px) {
+  .section { padding: 60px 0; }
+  .hero-trust { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .trust-item { white-space: normal; }
+  .about-visual { padding: 0 14px 14px 0; max-width: 100%; }
+  .channel { gap: 12px; }
+  .channel-icon { width: 42px; height: 42px; }
+  .footer-brand-lockup { gap: 12px; }
+}
+
 @media (max-width: 420px) {
-  .container { width: min(var(--maxw), calc(100% - 40px)); }
-  .brand-icon { width: 40px; height: 40px; }
-  .brand-text strong { font-size: 1.35rem; }
-  .brand-text small { font-size: 0.58rem; letter-spacing: 0.18em; }
+  .container { width: min(var(--maxw), calc(100% - 32px)); }
+  .brand-icon { width: 38px; height: 38px; }
+  .brand-text strong { font-size: 1.28rem; }
+  .brand-text small { font-size: 0.56rem; letter-spacing: 0.16em; }
   .hero-actions { flex-direction: column; align-items: stretch; }
   .hero-actions .btn { width: 100%; justify-content: center; }
+  .hero-visual { padding: 0; margin-top: 6px; }
+  .hero-frame { aspect-ratio: 4 / 4.8; }
   .hero-float-card-b { display: none; }
-  .hero-float-card-a { bottom: 20px; }
-  .about-badge { padding: 14px 18px; gap: 12px; }
-  .about-badge strong { font-size: 1.7rem; }
+  .hero-float-card-a { left: 10px; bottom: 14px; }
+  .about-badge { padding: 14px 16px; gap: 10px; }
+  .about-badge strong { font-size: 1.6rem; }
+  .contact-cta-card { padding: 24px 18px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
