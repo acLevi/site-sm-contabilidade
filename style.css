@@ -596,7 +596,7 @@ strong { color: #fff; }
 .about-photo {
   width: 100%; height: 100%;
   object-fit: cover;
-  object-position: center 42%;
+  object-position: calc(50% - 100px) center;
   filter: saturate(0.55) brightness(0.82) contrast(1.05);
 }
 .about-badge {
@@ -943,4 +943,46 @@ a.channel:hover .channel-icon { border-color: var(--gold-line-strong); color: va
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Mapa */
+.map-block { margin-top: 34px; }
+.map-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+.map-card-header {
+  padding: 24px 28px 10px;
+}
+.map-card-header h3 { margin-bottom: 6px; font-size: 1.7rem; }
+.map-card-header p { color: #c8d0da; margin-bottom: 0; }
+.map-embed {
+  border-top: 1px solid var(--line);
+  background: #0f1216;
+}
+.map-embed iframe {
+  display: block;
+  width: 100%;
+  height: 360px;
+  border: 0;
+  filter: saturate(0.2) brightness(0.88) contrast(1.05);
+}
+
+/* Logo no rodapé */
+.footer-logo-link {
+  display: inline-block;
+  margin-top: 20px;
+}
+.footer-logo {
+  display: block;
+  width: min(280px, 100%);
+  height: auto;
+  opacity: 0.92;
+}
+.footer-logo-link:hover .footer-logo { opacity: 1; }
+
+@media (max-width: 760px) {
+  .map-card-header { padding: 20px 20px 8px; }
+  .map-embed iframe { height: 280px; }
 }
